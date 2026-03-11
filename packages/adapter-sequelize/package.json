@@ -40,13 +40,13 @@
     "@auth/core": "workspace:*"
   },
   "peerDependencies": {
-    "sequelize": "^6.6.5"
+    "sequelize": "^6.37.8"
   },
   "devDependencies": {
     "@auth/adapter-test": "workspace:*",
     "@auth/tsconfig": "workspace:*",
     "jest": "^27.4.3",
-    "sequelize": "^6.6.5"
+    "sequelize": "^6.37.8"
   },
   "jest": {
     "preset": "@auth/adapter-test/jest"
