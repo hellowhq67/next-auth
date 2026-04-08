@@ -54,7 +54,7 @@
     "@types/uuid": "^8.3.3",
     "better-sqlite3": "^8.4.0",
     "drizzle-kit": "^0.19.5",
-    "drizzle-orm": "^0.27.0",
+    "drizzle-orm": "^0.45.2",
     "jest": "^27.4.3",
     "mysql2": "^3.2.0",
     "postgres": "^3.3.4"
